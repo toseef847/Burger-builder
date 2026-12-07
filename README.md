@@ -2,7 +2,21 @@
 
 A small React app for building a burger and placing an order.
 
-Built with [React](https://react.dev/) and [Vite](https://vite.dev/), tested with [Vitest](https://vitest.dev/). Requires Node.js 22.12 or newer.
+Built with [React](https://react.dev/) and [Vite](https://vite.dev/), tested with [Vitest](https://vitest.dev/).
+
+## Requirements
+
+- **Node.js 22.12 or newer** (Node 24 LTS recommended). Vite 8 and Vitest 5 do not run on older versions.
+- npm 10 or newer (ships with Node 22).
+
+Check your version with `node -v`. If you use [nvm](https://github.com/nvm-sh/nvm), run `nvm install 22 && nvm use 22`.
+
+## Getting Started
+
+```bash
+npm install
+npm start
+```
 
 ## Available Scripts
 
