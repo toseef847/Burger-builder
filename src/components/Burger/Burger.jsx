@@ -1,5 +1,5 @@
 import React from "react";
-import styles from "./Burger.css";
+import styles from "./Burger.module.css";
 import Burgeringredients from "./Burgeringredients/Burgeringredients";
 
 const Burger = (props) => {

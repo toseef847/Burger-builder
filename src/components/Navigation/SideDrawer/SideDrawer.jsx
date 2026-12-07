@@ -1,7 +1,7 @@
 import React from "react";
 import Logo from "../../Logo/Logo";
 import NavigationItems from "../NavigationItems/NavigationItems";
-import styles from "./SideDrawer.css";
+import styles from "./SideDrawer.module.css";
 import Aux from "../../../hoc/Auxiliary/Auxiliary";
 import BackDrop from "../../../components/UI/Backdrop";
 

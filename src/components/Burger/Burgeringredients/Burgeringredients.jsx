@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import styles from "./Burgeringredients.css";
+import styles from "./Burgeringredients.module.css";
 import propsTypes from "prop-types";
 
 class Burgeringredients extends Component {

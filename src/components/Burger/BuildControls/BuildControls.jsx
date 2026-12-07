@@ -1,5 +1,5 @@
 import React from "react";
-import styles from "./BuildControls.css";
+import styles from "./BuildControls.module.css";
 import BuildControl from "../BuildControl/BuildControl";
 
 const controls = [

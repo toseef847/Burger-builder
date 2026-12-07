@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import styels from "./Modal.css";
+import styels from "./Modal.module.css";
 import Aux from "../../hoc/Auxiliary/Auxiliary";
 import Backdrop from "../../components/UI/Backdrop";
 

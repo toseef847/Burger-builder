@@ -1,5 +1,5 @@
 import React from "react";
-import styles from "./NavigationItem.css";
+import styles from "./NavigationItem.module.css";
 
 const NavigationItem = (props) => {
   return (

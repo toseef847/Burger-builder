@@ -1,5 +1,5 @@
 import React from "react";
-import styles from "./Navbar.css";
+import styles from "./Navbar.module.css";
 import Logo from "../../Logo/Logo";
 import NavigationItems from "../NavigationItems/NavigationItems";
 import Hamburger from "../SideDrawer/Hamburger/Hamburger";

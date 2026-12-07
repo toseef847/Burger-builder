@@ -1,5 +1,5 @@
 import React from "react";
-import styles from "./Backdrop.css";
+import styles from "./Backdrop.module.css";
 
 const Backdrop = (props) => {
   return props.show ? (
